@@ -194,9 +194,3 @@ Visit `http://127.0.0.1:8000/docs` for **Swagger UI**.
 [https://github.com/shreyash1231/MCP-Server.git](https://github.com/shreyash1231/MCP-Server.git)
 
 ---
-
-## Notes
-
-* Authentication is intentionally omitted for demonstration purposes.
-* Business logic and transaction rules are implemented safely with ACID compliance.
-* This project serves as a demo for MCP endpoint security scanning and basic banking operations.
